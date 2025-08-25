@@ -39,8 +39,8 @@ lib/
 ### Steps
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/pokemon-flutter-app.git
-   cd pokemon-flutter-app
+   git clone https://github.com/batool-had/pokemon.git
+   cd pokemon
    ```
 
 2. **Install dependencies**
